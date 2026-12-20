@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;background:#f2f6fb;color:#172638;font:15px Arial,sans-serif;line-height:1.6}header{background:linear-gradient(120deg,#12345a,#23699e);color:white;padding:22px max(18px,calc((100% - 900px)/2))}header h1{margin:0;font-size:25px}header p{margin:2px 0;color:#dceafa}main{max-width:900px;margin:auto;padding:20px 15px 45px}.intro,.carte,.formule{background:white;border:1px solid #dfe7ef;border-radius:15px;padding:17px;margin-bottom:13px}.intro small{color:#3675a8;font-weight:bold;letter-spacing:1px}.intro h2{margin:5px 0}.intro p{color:#617286}input{width:100%;padding:14px;border:1px solid #cbd8e5;border-radius:10px;font-size:15px}.grille{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.carte{margin:0;text-align:left;display:flex;align-items:center;gap:10px;width:100%;cursor:pointer;color:#172638;font-weight:bold}.num{background:#e6f1fb;color:#123c69;border-radius:9px;padding:8px}.formule h3{margin:0 0 7px;color:#123c69}.formule p{white-space:pre-wrap;margin:0;line-height:1.8}button{font-size:14px}#retour{border:0;background:#dfebf7;color:#123c69;border-radius:9px;padding:10px 13px;margin:5px 0 15px;font-weight:bold}footer{text-align:center;background:#e6edf5;color:#617286;padding:20px;font-size:12px}[hidden]{display:none!important}@media(min-width:650px){.grille{grid-template-columns:repeat(3,1fr)}}@media(max-width:340px){.grille{grid-template-columns:1fr}}.logo-entete {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-entete img {
+  width: 75px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 15px;
+}

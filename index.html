@@ -1,0 +1,70 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123c69">
+
+  <title>Maths Facile</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="logo-entete">
+  <img src="logo-maths.png" alt="Logo Maths Facile">
+  <h1>Maths Facile</h1>
+</div>
+    <p>Toutes tes formules de maths à portée de main !</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <small>TERMINALE D · BURKINA FASO</small>
+      <h2>Révise tes mathématiques</h2>
+      <p>Les 16 chapitres de ton aide-mémoire.</p>
+      <input
+        id="recherche"
+        type="search"
+        placeholder="Rechercher une notion ou formule…"
+      >
+    </section>
+
+    <section id="accueil">
+      <h2>Mes 16 chapitres</h2>
+      <div id="chapitres" class="grille"></div>
+    </section>
+
+    <section id="page" hidden>
+      <button id="retour">← Retour aux chapitres</button>
+      <h2 id="titre"></h2>
+      <div id="contenu"></div>
+    </section>
+  </main>
+
+  <footer>
+    Maths Facile · Terminale D · Utilisation hors connexion
+  </footer>
+
+  <script src="./script.js"></script>
+
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./service-worker.js")
+          .then(() => {
+            console.log("Maths Facile : mode hors connexion activé !");
+          })
+          .catch(error => {
+            console.error("Erreur du service worker :", error);
+          });
+      });
+    }
+  </script>
+
+</body>
+</html>

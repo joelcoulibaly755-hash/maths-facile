@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.joelcoulibaly755_hash.twa",
+        "sha256_cert_fingerprints": ["35:C9:4D:0B:FA:A6:37:66:EF:59:E6:56:6D:A2:BF:66:6E:FE:4E:96:BD:3F:3E:D5:DC:9A:ED:10:77:2D:9D:D7"]
+      }
+    }]
